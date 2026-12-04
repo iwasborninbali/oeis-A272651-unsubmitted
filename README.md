@@ -1,7 +1,7 @@
 # OEIS A272651: verified lower bounds for large grids (not yet submitted)
 
 <!-- oeis-status:begin -->
-**OEIS status: not submitted** (lab registry, 3 Dec 2026).
+**OEIS status: not submitted** (lab registry, 4 Dec 2026).
 
 - [A272651](https://oeis.org/A272651), sixteen explicit sets above 3(p-1) for n = 2p, 106 <= n <= 802: **not-for-oeis** (2026-11-29: 29 Nov 2026 (guide, by the charter of 4 Nov): not for the OEIS. For n <= 302 our sets are superseded by published ones (about 1.8n points); for n = 398..802 ours have about 1.54n points, below that trend, and larger sets are already reported. A link to such a table would be stale on arrival. The repository stays public). Certificate: complete.
 
